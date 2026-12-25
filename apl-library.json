@@ -1,0 +1,20 @@
+{
+  "name": "pytest_md_report",
+  "package": "pytest-md-report",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_md_report للغة APL",
+  "description": "مكتبة pytest_md_report للغة APL. كلمات عربية للغة APL تلف حزمة pytest_md_report.",
+  "entry": "pytest_md_report_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-md-report"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_md_report"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_md_report"
+}
